@@ -1,0 +1,54 @@
+# ===============================================
+# IBAN Manager Pro - Requirements
+# ===============================================
+# Application de génération et vérification d'IBAN
+# Dernière mise à jour: Octobre 2025
+# Python version: 3.8+
+# ===============================================
+
+# -------------------- Core Framework --------------------
+streamlit>=1.28.0                # Framework web pour data science
+streamlit-option-menu>=0.3.6     # Menu personnalisé pour Streamlit
+
+# -------------------- HTTP & API --------------------
+requests>=2.31.0                 # Requêtes HTTP pour OpenIBAN API
+urllib3>=2.0.0                   # Client HTTP de bas niveau
+certifi>=2023.7.22               # Certificats SSL/TLS
+
+# -------------------- Data Processing --------------------
+pandas>=2.0.0                    # Manipulation et analyse de données
+numpy>=1.24.0                    # Calculs numériques et arrays
+
+# -------------------- Data Validation --------------------
+python-dateutil>=2.8.2           # Extensions pour datetime
+pytz>=2023.3                     # Gestion des fuseaux horaires
+
+# -------------------- File Handling --------------------
+openpyxl>=3.1.2                  # Lecture/écriture fichiers Excel
+xlsxwriter>=3.1.9                # Création fichiers Excel
+python-dotenv>=1.0.0             # Gestion variables d'environnement
+
+# -------------------- UI Enhancement --------------------
+plotly>=5.17.0                   # Graphiques interactifs
+altair>=5.1.0                    # Visualisations déclaratives
+pillow>=10.0.0                   # Traitement d'images
+
+# -------------------- Utilities --------------------
+python-slugify>=8.0.1            # Normalisation de chaînes
+validators>=0.22.0               # Validation d'URLs, emails, IBANs
+pydantic>=2.4.0                  # Validation de données
+
+# -------------------- Legacy (Tkinter version) --------------------
+# Note: tkinter est inclus avec Python standard
+# Pas besoin d'installation séparée
+
+# -------------------- Development (optionnel) --------------------
+# Décommenter pour le développement
+# pytest>=7.4.0                  # Framework de tests
+# black>=23.10.0                 # Formatage de code
+# flake8>=6.1.0                  # Linter Python
+# mypy>=1.6.0                    # Vérification de types
+# pre-commit>=3.5.0              # Git hooks
+
+# -------------------- Security --------------------
+cryptography>=41.0.0             # Opérations cryptographiques

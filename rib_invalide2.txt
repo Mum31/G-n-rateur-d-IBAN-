@@ -1,0 +1,4 @@
+Code banque : 12345
+Code agence : 67890
+Numéro de compte : 00012345678A
+Chiffre d'indicatif national : 12
