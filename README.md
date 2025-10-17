@@ -48,69 +48,6 @@ scraping/
 │
 ├── rib_invalide2.txt              #   Exemple de RIB invalide     ``
 
-### Description des fichiers
-
-#### Fichiers principaux
-
-| Fichier | Description | Type |
-|---------|-------------|------|
-| `application_rib.py` | Application Streamlit avec interface moderne et fonctionnalités avancées | Python / Streamlit |
-| `generateur_iban.py` | Version originale avec interface Tkinter (legacy) | Python / Tkinter |
-| `requirements.txt` | Liste des dépendances Python nécessaires | Text |
-| `README.md` | Documentation complète du projet | Markdown |
-
-#### Fichiers de données
-
-| Fichier | Description | Format |
-|---------|-------------|--------|
-| `rib_data.txt` | Exemple de fichier RIB valide pour tests | Text |
-| `rib_invalide2.txt` | Exemple de fichier RIB invalide pour tests | Text |
-
-##  Fonctionnalités
-
-### 1. **Calcul d'IBAN** 
-- Saisie manuelle des coordonnées bancaires (code banque, agence, compte, clé RIB)
-- Import de fichiers RIB au format texte
-- Calcul automatique de la clé IBAN selon la norme ISO 13616
-- Formatage automatique de l'IBAN (groupes de 4 caractères)
-
-### 2. **Vérification d'IBAN** 
-- Validation du format de l'IBAN
-- Vérification en ligne via l'API OpenIBAN
-- Récupération des informations bancaires :
-  - Nom de la banque
-  - Code BIC/SWIFT
-  - Localisation (ville, code postal, pays)
-  - Code banque
-
-### 3. **Traitement en lot** 
-- Vérification simultanée de plusieurs IBANs
-- Barre de progression en temps réel
-- Affichage des résultats sous forme de tableau
-- Statistiques agrégées (valides/invalides/erreurs)
-- Export des résultats au format CSV
-
-### 4. **Historique** 
-- Enregistrement de toutes les opérations
-- Filtrage par type d'opération
-- Horodatage de chaque action
-- Export de l'historique en CSV
-- Statistiques de l'historique dans la sidebar
-
-### 5. **Interface utilisateur** 
-- Design moderne et responsive
-- Sidebar avec navigation et statistiques
-- Icônes et émojis pour une meilleure UX
-- Feedback visuel (success, warning, error)
-- CSS personnalisé avec gradients
-
-##  Installation
-
-### Prérequis
-
-- Python 3.8 ou supérieur
-- pip (gestionnaire de paquets Python)
-
 ### Installation des dépendances
 
 1. **Cloner le projet**
